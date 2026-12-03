@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Require apple-cf 0.12 and doom-fish-utils 0.5.
+
 ### Fixed
 
 - The quadrature callback writes each native output value without a read of its previous value, even after a panic.
